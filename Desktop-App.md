@@ -7,10 +7,6 @@
 > [!NOTE]
 > Developed and tested on Ubuntu 24.04 under X11, and smoke-tested in CI on a virtual display. Linux only for now.
 
-## Keep-out zones
-
-With an area on screen, press **Draw keep-out**, click the corners of a lake, building or no-fly zone, then double-click, right-click or press **Finish keep-out**. The zone is drawn in red, with a dashed outline for its safety margin (the **Keep-out margin** field, default 5 m). Press **Plan survey** to replan. Opening a file whose polygon has holes loads them as zones automatically. **Clear area** removes the area and its zones.
-
 ## Layout
 
 | Area | What it does |
@@ -34,6 +30,10 @@ An area needs at least three corners.
 ## Change the plan
 
 Edit any parameter and press **Plan survey** (or `Enter` in a field). Leave **Battery endurance** empty to skip the battery check; enter minutes to see whether it fits and to get sorties. See [Choosing parameters](Choosing-Parameters).
+
+## Keep-out zones
+
+With an area on screen, press **Draw keep-out**, click the corners of a lake, building or no-fly zone, then double-click, right-click or press **Finish keep-out**. The zone is drawn in red, with a dashed outline for its safety margin (the **Keep-out margin** field, default 5 m). Press **Plan survey** to replan. Opening a file whose polygon has holes loads them as zones automatically. **Clear area** removes the area and its zones.
 
 ## Navigate and export
 
