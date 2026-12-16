@@ -19,7 +19,7 @@ No. Planning, the desktop app and the exports all run offline.
 GeoJSON and KML polygons. If a file has several, the first is used.
 
 **Which operating systems are supported?**
-The command line is plain Python 3.9+. The desktop app is developed and tested on Linux. There is a Debian/Ubuntu package.
+Linux is tested. The command line is plain Python 3.9+ and is expected to work on Windows and macOS, but that is not tested yet, and the desktop app and installers for those systems are planned. See the [Roadmap](Roadmap#platforms). If you have a Windows PC or a Mac, [try it and tell us](https://github.com/Arisudan/sweepsar/issues/59).
 
 **Which ground stations work with the `.plan` file?**
 The export targets QGroundControl, but it is minimal and not validated against every version. It contains survey waypoints only: add takeoff, return-to-launch and failsafes yourself.
