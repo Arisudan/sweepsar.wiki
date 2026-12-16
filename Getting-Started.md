@@ -8,7 +8,14 @@ Pick one way to install. All of them run offline.
 2. Install it: `sudo apt install ./sweepsar_<version>_all.deb`
 3. Start **SweepSAR** from your applications menu, or run `sweepsar-gui`.
 
-## Option B: pip, from source
+## Option B: pip
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install sweepsar
+```
+
+From [PyPI](https://pypi.org/project/sweepsar/). To work on the code or try the bundled example areas, install from source instead:
 
 ```bash
 git clone https://github.com/Arisudan/sweepsar.git
