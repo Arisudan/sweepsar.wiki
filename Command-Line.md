@@ -18,6 +18,8 @@ sweepsar plan AREA [options]
 | `--focal-length` | Lens focal length in mm | `8.8` |
 | `--endurance-min` | Battery endurance in minutes; enables the battery check and sorties | off |
 | `--reserve` | Fraction of the battery held back | `0.25` |
+| `--turn-time SEC` | Seconds lost in each turn between lines. Optional, makes the time estimate more realistic | `0` |
+| `--flight-overhead SEC` | Seconds per flight for takeoff, climb, descent and landing | `0` |
 | `--keepout FILE` | GeoJSON/KML whose polygons are keep-out zones (repeatable). Holes in the area file count too | none |
 | `--keepout-buffer` | Safety margin around keep-out zones, metres | `5` |
 | `--geojson-out FILE` | Write the area and flight path as GeoJSON | off |
@@ -50,6 +52,16 @@ sweepsar plan examples/field.geojson --altitude 60 --speed 10 --endurance-min 20
 ```text
 battery:      OK (usable 15.0 min)
 sorties:      1 (each returns to the first waypoint)
+```
+
+**A more realistic time** (your own measured allowances, 4 s per turn and 90 s per flight):
+
+```bash
+sweepsar plan examples/field.geojson --altitude 60 --speed 10 --turn-time 4 --flight-overhead 90
+```
+
+```text
+flight time:  4.7 min (includes 7 turn(s) at 4 s and 90 s per flight; no wind)
 ```
 
 **KML input and all outputs:**

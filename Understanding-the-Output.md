@@ -7,7 +7,7 @@
 | `area` | Size of the search area in hectares |
 | `flight lines` | Number of parallel passes, the spacing between them and the camera swath |
 | `path length` | Distance flown, including the turns between lines |
-| `flight time` | Path length divided by speed. A **lower bound**: no takeoff, climb, turns or wind |
+| `flight time` | Path length divided by speed. By default a **lower bound**: no takeoff, climb, turns or wind. With `--turn-time` and `--flight-overhead` it adds those allowances (the line says so). Wind is never modelled |
 | `battery` | Whether one flight fits the usable battery (endurance minus the reserve) |
 | `sorties` | The flights needed when it does not fit. Each starts and ends at the first waypoint |
 

@@ -6,6 +6,9 @@ No. It writes plans only. It never connects to, arms or controls a vehicle.
 **Can I trust the numbers?**
 They are estimates from a simple model: flat ground, constant speed, no wind. Flight time is a lower bound. Always check a plan in your ground station and keep real margin. See the [Field checklist](Field-Checklist).
 
+**How do I get a more realistic flight time?**
+Add your own measured allowances: `--turn-time` (seconds per turn) and `--flight-overhead` (seconds per flight for takeoff, climb, descent and landing). The battery check and sorties use them too.
+
 **Does it need internet?**
 No. Planning, the desktop app and the exports all run offline.
 

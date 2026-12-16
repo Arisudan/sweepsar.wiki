@@ -35,6 +35,10 @@ Edit any parameter and press **Plan survey** (or `Enter` in a field). Leave **Ba
 
 With an area on screen, press **Draw keep-out**, click the corners of a lake, building or no-fly zone, then double-click, right-click or press **Finish keep-out**. The zone is drawn in red, with a dashed outline for its safety margin (the **Keep-out margin** field, default 5 m). Press **Plan survey** to replan. Opening a file whose polygon has holes loads them as zones automatically. **Clear area** removes the area and its zones.
 
+## Theme and layout
+
+**View > Switch light / dark theme** (Ctrl+T) changes the theme. Parameters are on the left in two columns, the map is in the middle, and the results panel sits under the map.
+
 ## Navigate and export
 
 | Action | How |
