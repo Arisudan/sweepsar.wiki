@@ -19,6 +19,7 @@
 - **Coloured lines**: the flight path, one colour per sortie.
 - **Green START, red END**: where the survey begins and ends.
 - **Dashed lines**: the transit from the launch point to the start of each sortie.
+- **Red areas, dashed outline**: keep-out zones and their safety margin.
 - **Scale bar and N arrow**: size and orientation.
 
 > [!NOTE]

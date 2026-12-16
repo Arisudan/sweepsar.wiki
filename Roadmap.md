@@ -7,6 +7,7 @@ This is where the project is going, not a promise. Priorities follow what users 
 | Version | Highlights |
 | --- | --- |
 | **0.1.0** | Lawn-mower planner for GeoJSON/KML areas, battery check and sorties, GeoJSON / QGroundControl / SVG export |
+| **Unreleased** | Keep-out zones: polygon holes, `--keepout` files, a safety margin, and drawing them in the app |
 | **0.2.0** | Linux desktop app, new logo and preview, Debian/Ubuntu package, project renamed to SweepSAR |
 
 ## Next: open issues you can pick up
@@ -29,7 +30,6 @@ This is where the project is going, not a promise. Priorities follow what users 
 
 These are not scheduled. Open a discussion if one matters to you.
 
-- Keep-out zones (holes inside the search area)
 - More desktop-app polish: light theme, results table, drag-and-drop of area files
 - Interactive map as an optional view
 - Publishing to PyPI

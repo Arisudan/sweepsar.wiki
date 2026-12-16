@@ -18,6 +18,9 @@ The command line is plain Python 3.9+. The desktop app is developed and tested o
 **Which ground stations work with the `.plan` file?**
 The export targets QGroundControl, but it is minimal and not validated against every version. It contains survey waypoints only: add takeoff, return-to-launch and failsafes yourself.
 
+**Can I avoid a lake, a building or a no-fly area?**
+Yes. Use holes in the area polygon, `--keepout FILE`, or **Draw keep-out** in the app. Lines never enter a zone or its safety margin, and transits route around it. The zones are **not** exported to the `.plan` file as a geofence, so they are not enforced in flight.
+
 **Why does the path cross outside my concave area?**
 Between two segments on the same line the aircraft transits in a straight line. Try another heading, or split the area.
 

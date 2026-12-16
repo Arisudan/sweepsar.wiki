@@ -18,6 +18,8 @@ sweepsar plan AREA [options]
 | `--focal-length` | Lens focal length in mm | `8.8` |
 | `--endurance-min` | Battery endurance in minutes; enables the battery check and sorties | off |
 | `--reserve` | Fraction of the battery held back | `0.25` |
+| `--keepout FILE` | GeoJSON/KML whose polygons are keep-out zones (repeatable). Holes in the area file count too | none |
+| `--keepout-buffer` | Safety margin around keep-out zones, metres | `5` |
 | `--geojson-out FILE` | Write the area and flight path as GeoJSON | off |
 | `--plan-out FILE` | Write a QGroundControl `.plan` (numbered files if several sorties) | off |
 | `--svg-out FILE` | Write an offline SVG preview | off |
@@ -55,6 +57,19 @@ sorties:      1 (each returns to the first waypoint)
 ```bash
 sweepsar plan examples/field.kml --altitude 60 --speed 10 --endurance-min 20 \
     --geojson-out survey.geojson --plan-out survey.plan --svg-out survey.svg
+```
+
+**Avoiding a pond and a building** (holes in the area file, or `--keepout` files):
+
+```bash
+sweepsar plan examples/field_with_keepouts.geojson --altitude 60 --speed 10 --heading 90 --endurance-min 6
+```
+
+```text
+area:         3.75 ha
+keep-out:     2 zone(s), flown around (area is net of them)
+flight lines: 12 (spacing 27.0 m, swath 90.0 m)
+path length:  1.86 km
 ```
 
 ## In scripts
