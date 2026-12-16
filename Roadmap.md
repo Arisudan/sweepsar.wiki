@@ -12,6 +12,17 @@ This is where the project is going, not a promise. Priorities follow what users 
 
 ## Next: open issues you can pick up
 
+The list changes often, so these filters are always current:
+
+| Filter | For |
+| --- | --- |
+| [Good first issues](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) | Small, well-described tasks for a first pull request |
+| [Help wanted](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) | Bigger features and design work |
+| [Command line](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+cli%22) · [Desktop app](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+gui%22) · [Planner](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+planner%22) · [Export](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+export%22) | By part of the code |
+| [Docs](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+docs%22) · [Packaging](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+packaging%22) · [Tooling](https://github.com/Arisudan/sweepsar/issues?q=is%3Aissue+is%3Aopen+label%3A%22area%3A+tooling%22) | Non-code and project work |
+
+A few of the larger ones:
+
 | Issue | Area | Level |
 | --- | --- | --- |
 | [#16 `--version` flag](https://github.com/Arisudan/sweepsar/issues/16) | CLI | Good first issue |
