@@ -1,20 +1,34 @@
 # FAQ
 
-**Does SweepSAR fly the drone?** No. It only writes plans. It never connects to a vehicle.
+**Does SweepSAR fly the drone?**
+No. It writes plans only. It never connects to, arms or controls a vehicle.
 
-**Does it need internet?** No. It runs fully offline with no dependencies.
+**Can I trust the numbers?**
+They are estimates from a simple model: flat ground, constant speed, no wind. Flight time is a lower bound. Always check a plan in your ground station and keep real margin. See the [Field checklist](Field-Checklist).
 
-**Which file formats can I give it?** GeoJSON and KML polygons. The first polygon is used.
+**Does it need internet?**
+No. Planning, the desktop app and the exports all run offline.
 
-**Which ground stations work?** The `.plan` export targets QGroundControl, but it is minimal and
-not validated against every version. Open it and check every waypoint.
+**Which area formats work?**
+GeoJSON and KML polygons. If a file has several, the first is used.
 
-**Why is my estimated time shorter than reality?** It is path length divided by speed. It ignores
-takeoff, climb, turns, wind and battery ageing.
+**Which operating systems are supported?**
+The command line is plain Python 3.9+. The desktop app is developed and tested on Linux. There is a Debian/Ubuntu package.
 
-**Why does the path cross outside my concave area?** Between segments on the same line the
-aircraft transits in a straight line. Splitting the area into simple parts avoids that.
+**Which ground stations work with the `.plan` file?**
+The export targets QGroundControl, but it is minimal and not validated against every version. It contains survey waypoints only: add takeoff, return-to-launch and failsafes yourself.
 
-**How do I report a bug or a safety problem?** Use the
-[issue forms](https://github.com/Arisudan/sweepsar/issues/new/choose). For security problems use
-private reporting, see SECURITY.md in the repository.
+**Why does the path cross outside my concave area?**
+Between two segments on the same line the aircraft transits in a straight line. Try another heading, or split the area.
+
+**Why is there no map under the area?**
+Offline-first is a design goal, so there are no map tiles. Open the `.geojson` export in QGIS or geojson.io to see it over a real map.
+
+**How do I get several batteries' worth of plans?**
+Give `--endurance-min`. If the survey does not fit, you get sorties and one numbered `.plan` file for each.
+
+**How can I help?**
+Pick a starter issue. See [Contributing](Contributing).
+
+**I found a plan that looks unsafe.**
+Please [report it](https://github.com/Arisudan/sweepsar/issues/new/choose). For security problems use the repository's private vulnerability reporting.

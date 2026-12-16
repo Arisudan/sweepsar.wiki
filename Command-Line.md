@@ -1,0 +1,62 @@
+# Command line
+
+```text
+sweepsar plan AREA [options]
+```
+
+`AREA` is a GeoJSON or KML file containing a polygon (the first polygon is used).
+
+## Options
+
+| Option | Meaning | Default |
+| --- | --- | --- |
+| `--altitude` | Flight altitude in metres (**required**) | none |
+| `--speed` | Ground speed in m/s (**required**) | none |
+| `--side-overlap` | Overlap between adjacent lines, 0 to under 1 | `0.7` |
+| `--heading` | Flight-line direction, degrees clockwise from north | `0` |
+| `--sensor-width` | Camera sensor width in mm | `13.2` |
+| `--focal-length` | Lens focal length in mm | `8.8` |
+| `--endurance-min` | Battery endurance in minutes; enables the battery check and sorties | off |
+| `--reserve` | Fraction of the battery held back | `0.25` |
+| `--geojson-out FILE` | Write the area and flight path as GeoJSON | off |
+| `--plan-out FILE` | Write a QGroundControl `.plan` (numbered files if several sorties) | off |
+| `--svg-out FILE` | Write an offline SVG preview | off |
+
+Exit codes: `0` success, `2` an error such as a missing file or an invalid area (the message starts with `error:`).
+
+## Examples
+
+**A quick estimate** for a 200 m field:
+
+```bash
+sweepsar plan examples/field.geojson --altitude 60 --speed 10
+```
+
+```text
+area:         4.00 ha
+flight lines: 8 (spacing 27.0 m, swath 90.0 m)
+path length:  1.77 km
+flight time:  3.0 min (lower bound: no turns, climb or wind)
+```
+
+**With a battery check** (20 minutes of endurance, 25 % reserve):
+
+```bash
+sweepsar plan examples/field.geojson --altitude 60 --speed 10 --endurance-min 20
+```
+
+```text
+battery:      OK (usable 15.0 min)
+sorties:      1 (each returns to the first waypoint)
+```
+
+**KML input and all outputs:**
+
+```bash
+sweepsar plan examples/field.kml --altitude 60 --speed 10 --endurance-min 20 \
+    --geojson-out survey.geojson --plan-out survey.plan --svg-out survey.svg
+```
+
+## In scripts
+
+The Python API mirrors the command: `sweepsar.mission.plan_survey(...)` returns a plan object, `sweepsar.sorties.split_sorties(...)` splits it, and `sweepsar.export` writes files. The [source](https://github.com/Arisudan/sweepsar/tree/main/sweepsar) is small and documented.
