@@ -7,7 +7,7 @@ This is where the project is going, not a promise. Priorities follow what users 
 | Version | Highlights |
 | --- | --- |
 | **0.1.0** | Lawn-mower planner for GeoJSON/KML areas, battery check and sorties, GeoJSON / QGroundControl / SVG export |
-| **Unreleased** | Keep-out zones (polygon holes, `--keepout` files, safety margin, drawing in the app); optional turn and takeoff/landing time allowances; light/dark theme; pre-flight checklist before `.plan` export |
+| **Unreleased** | Expanding-square search (`sweepsar square`); keep-out zones (polygon holes, `--keepout` files, safety margin, drawing in the app); optional turn and takeoff/landing time allowances; light/dark theme; pre-flight checklist before `.plan` export |
 | **0.2.0** | Linux desktop app, new logo and preview, Debian/Ubuntu package, project renamed to SweepSAR |
 
 ## Next: open issues you can pick up
@@ -44,6 +44,9 @@ These are not scheduled. Open a discussion if one matters to you.
 - Drag-and-drop of area files (needs a Tk extension, so it would break the zero-dependency rule)
 - Interactive map as an optional view
 - Publishing to PyPI
+
+- Sector ordering by probability for large areas
+- Along-track overlap and photo spacing (see issue #20)
 
 ## Packaging
 

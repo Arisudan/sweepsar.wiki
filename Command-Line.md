@@ -84,6 +84,27 @@ flight lines: 12 (spacing 27.0 m, swath 90.0 m)
 path length:  1.86 km
 ```
 
+## Expanding-square search
+
+```text
+sweepsar square --center LAT,LON --radius METRES --altitude M --speed M/S [options]
+```
+
+Plans a clockwise expanding square from a last-known point. `--radius` is half the side of the square to cover. Camera, battery, `--turn-time`, `--flight-overhead`, `--heading` (direction of the first leg) and the output options work as for `plan`.
+
+```bash
+sweepsar square --center 13.0827,80.2707 --radius 100 --altitude 50 --speed 8 --endurance-min 15
+```
+
+```text
+area:         4.10 ha
+flight lines: 18 (spacing 22.5 m, swath 75.0 m)
+path length:  2.03 km
+battery:      OK (usable 11.2 min)
+```
+
+The first waypoint is the datum itself, so get there first. It is one continuous flight (no sorties) and it does not know about keep-out zones.
+
 ## In scripts
 
 The Python API mirrors the command: `sweepsar.mission.plan_survey(...)` returns a plan object, `sweepsar.sorties.split_sorties(...)` splits it, and `sweepsar.export` writes files. The [source](https://github.com/Arisudan/sweepsar/tree/main/sweepsar) is small and documented.
